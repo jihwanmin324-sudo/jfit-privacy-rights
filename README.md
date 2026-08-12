@@ -1,0 +1,1 @@
+# jfit-privacy-rights
